@@ -9,4 +9,15 @@ public partial class MainPage : ContentPage
 		InitializeComponent();
 		BindingContext = viewModel;
 	}
+	void metodoSaludar(object sender, EventArgs e)
+	{
+		if(string.IsNullOrWhiteSpace(NameEntry.Text))
+		{
+			resultado.Text = "Escribe tu nombre";
+		
+		}else
+		{
+		resultado.Text = "Hola, " + NameEntry.Text;
+		}
+	}
 }
